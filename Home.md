@@ -32,10 +32,10 @@ Work to be done for advancement
 •	Provide users error message for improper input.
 •	Limit character input length depending on fields. 
 •	Include components like:
-a)	Instructions
-b)	Disclaimers
-c)	Link to the metadata validator
-d)	Contact information to the Search Solutions Unit
+> a)	Instructions
+> b)	Disclaimers
+> c)	Link to the metadata validator
+> d)	Contact information to the Search Solutions Unit
 •	Incorporate StatsCan theme.
 •	Host the build on an internal server.
 •	Code clean up and commenting.
